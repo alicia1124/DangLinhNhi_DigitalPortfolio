@@ -1,0 +1,6 @@
+CÁCH XEM VÀ ĐƯA TRANG LÊN MẠNG
+1. Giải nén, nhấp đúp index.html để xem thử.
+2. Trên github.com: New repository (Public) > uploading an existing file
+   > kéo TẤT CẢ những gì nằm trong thư mục này (các file .html và thư mục assets) > Commit changes.
+3. Settings > Pages > Deploy from a branch > main, / (root) > Save.
+4. Đợi vài phút rồi mở link hiện ở đầu trang Pages.
